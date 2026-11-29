@@ -20,11 +20,12 @@ Outside of programming, I enjoy:
 
 ## Projects
 
-**[Literary Quote Clock (Rewrite)](https://github.com/alextaschuk/Lit-Clock-Cpp-Rewrite)** | _C++_
+**[Literary Quote Clock (Rewrite)](https://github.com/alextaschuk/Lit-Clock-Cpp-Rewrite)** | _C++_, _C_, _Bash_
 - A clock that tells the time using quotes from books.
 - Image generation on this version is significantly faster.
 - The custom text-rendering pipeline includes more intuitive text formatting and has more accurate vertical text spacing, improving the readability of quotes compared to the Python clock.
 - Includes scripts to automate installing and uninstalling the clock, boot-time startup, and enable daily updates.
+- Optimized Waveshare's display driver by fixing a buffer overflow bug with packed SPI writes, added 4KB bulk SPI writes, and cut per-image GPIO library calls from ∼1.55 million to ∼190.
 
   <img width="362" height="268" src="https://github.com/user-attachments/assets/3f922768-398e-4a0d-a000-04cd4dbd8780" />
 
