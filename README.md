@@ -25,9 +25,8 @@ Outside of programming, I enjoy:
 - The clock's text-rendering pipeline includes more intuitive text formatting and accuratly spaces text vertically, improving the readability of quotes compared to my Python renderer. Quote rendering on this version is also significantly faster.
 - Optimized Waveshare's display driver for the EPD:
   - Fixed an integer overflow bug that prevented packed SPI writes.
-  - Cut per-image SPI transactions from 388,096 to 1.
-  - Cut per-image SPI library calls from 1,552,256 to ∼190.
-- Wrote scripts to automate installing and uninstalling the clock, boot-time startup, and daily updates.
+  - Cut SPI library calls per image from 776,128 to 190 and increased upload speed by up to 14.6x.
+- Wrote scripts to automate installing and uninstalling the clock, enable boot-time startup, and enable daily updates.
 
   <img width="362" height="268" src="https://github.com/user-attachments/assets/3f922768-398e-4a0d-a000-04cd4dbd8780" />
 
@@ -42,7 +41,6 @@ Outside of programming, I enjoy:
 
 **[Clock-Related Text Detection in Novels with Deep Learning](https://github.com/alextaschuk/Clock-Based-Text-Detection)** | _Python_, _transformers_
 - A Python data-processing pipeline to identify clock-related temporal expressions (e.g., "half-past eight in the evening") in novels using fine-tuned transformer models.
-
   1. Integrated a fine-tuned BERT token classifier with GPT-5.4 mini to filter non-clock-related temporal expressions and extract relevant sentence context.
   2. A fine-tuned RoBERTa seq2seq model was on its own.
 
@@ -56,7 +54,7 @@ Outside of programming, I enjoy:
 
 - Users can connect their GitHub account and deploy their generated static web portfolio to GitHub Pages to share with others.
 
-  <img width="500" src="https://github.com/user-attachments/assets/0ce66e34-dd45-42ec-9dbf-fca80f226155" />
+  <img width="500" src="https://github.com/user-attachments/assets/0ce66e34-dd45-42ec-9dbf-fca80f226155"/>
 
 
 **[Literary Quote Clock](https://github.com/alextaschuk/Literary-Quote-Clock)** | _Python_
