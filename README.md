@@ -21,9 +21,9 @@ Outside of programming, I enjoy:
 ## Projects
 
 **[Literary Quote Clock (Rewrite)](https://github.com/alextaschuk/Lit-Clock-Cpp-Rewrite)** | _C++_, _C_, _Bash_
-- A clock made with a Raspberry Pi and an e-paper dispaly that tells the time using quotes from books, rewritten in C++.
+- A clock made for a Raspberry Pi with an an e-paper display that tells the time using quotes from books, rewritten in C++.
   - I wrote the [original clock](https://github.com/alextaschuk/Literary-Quote-Clock) in Python.
-- The clock's text-rendering pipeline includes more intuitive text formatting and accuratly spaces text vertically, improving the readability of quotes compared to my Python renderer. Quote rendering on this version is also significantly faster.
+- The clock's text-rendering pipeline includes more intuitive text formatting and accurately spaces text vertically, improving the readability of quotes compared to my Python renderer. Quote rendering on this version is also significantly faster.
 - Optimized Waveshare's display driver for the EPD:
   - Fixed an integer overflow bug that prevented packed SPI writes.
   - Cut SPI library calls per image from 776,128 to 190 and increased upload speed by up to 14.6x.
