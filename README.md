@@ -21,15 +21,15 @@ Outside of programming, I enjoy:
 ## Projects
 
 **[Literary Quote Clock (Rewrite)](https://github.com/alextaschuk/Lit-Clock-Cpp-Rewrite)** | _C++_, _C_, _Bash_
-- A clock made for a Raspberry Pi with an an e-paper display that tells the time using quotes from books, rewritten in C++.
+- A clock made for a Raspberry Pi with an e-paper display that tells the time using quotes from books, rewritten in C++.
   - I wrote the [original clock](https://github.com/alextaschuk/Literary-Quote-Clock) in Python.
 - The clock's text-rendering pipeline includes more intuitive text formatting and accurately spaces text vertically, improving the readability of quotes compared to my Python renderer. Quote rendering on this version is also significantly faster.
 - Optimized Waveshare's display driver for the EPD:
   - Fixed an integer overflow bug that prevented packed SPI writes.
   - Cut SPI library calls per image from 776,128 to 190 and increased upload speed by up to 14.6x.
-- Wrote scripts to automate installing and uninstalling the clock, enable boot-time startup, and enable daily updates.
+- Wrote scripts to automate installing & uninstalling the clock, enabling boot-time startup, and enabling automatic daily updates.
 
-  <img width="362" height="268" src="https://github.com/user-attachments/assets/3f922768-398e-4a0d-a000-04cd4dbd8780" />
+  <img width="362" height="268" alt="image" src="https://github.com/user-attachments/assets/7be2e120-3147-4b08-a50c-62e5b3612be3" />
 
 
 **[TCP Congestion Anomaly Detection](https://github.com/alextaschuk/TCP-Congestion-Anomaly-Detection)** | _C_, _TensorFlow_
